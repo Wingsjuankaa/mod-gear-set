@@ -1,0 +1,25 @@
+################################################################################
+# mod-gear-set – Gestión de sets de equipamiento guardados
+################################################################################
+# Versión: 1.0.0
+#
+# Permite guardar el equipamiento actual de un personaje como un "set",
+# nombrarlo, y luego añadir todos sus items al inventario de cualquier
+# personaje con un simple comando.
+#
+# Tablas requeridas (WorldDatabase):
+#   mod_gear_sets       – cabecera de cada set (id, nombre, creador)
+#   mod_gear_set_items  – items por slot de cada set
+#
+# Ejecutar sql/mod_gear_set.sql en la base de datos world antes de usar.
+################################################################################
+
+[worldserver]
+
+#
+# GearSet.Enable
+#   Activa o desactiva el módulo.
+#   Predeterminado: 1 (activado)
+#
+GearSet.Enable = 1
+
