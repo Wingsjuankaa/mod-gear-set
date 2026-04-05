@@ -21,7 +21,7 @@ Módulo para AzerothCore que permite **guardar sets de equipamiento** con nombre
 
 ## Comandos
 
-Todos los comandos requieren al menos nivel de seguridad **Moderador** (`SEC_MODERATOR`), excepto `.gearset delete` (GameMaster) y `.gearset reload` (Administrador).
+Todos los comandos requieren nivel de seguridad **GameMaster** (`SEC_GAMEMASTER`), excepto `.gearset reload` que requiere **Administrador** (`SEC_ADMINISTRATOR`).
 
 | Comando | Descripción |
 |---|---|

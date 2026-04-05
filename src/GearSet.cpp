@@ -275,10 +275,10 @@ public:
     {
         static ChatCommandTable sub =
         {
-            { "save",   HandleGearSetSave,   SEC_MODERATOR,     Console::No },
-            { "list",   HandleGearSetList,   SEC_MODERATOR,     Console::No },
-            { "info",   HandleGearSetInfo,   SEC_MODERATOR,     Console::No },
-            { "get",    HandleGearSetGet,    SEC_MODERATOR,     Console::No },
+            { "save",   HandleGearSetSave,   SEC_GAMEMASTER,    Console::No },
+            { "list",   HandleGearSetList,   SEC_GAMEMASTER,    Console::No },
+            { "info",   HandleGearSetInfo,   SEC_GAMEMASTER,    Console::No },
+            { "get",    HandleGearSetGet,    SEC_GAMEMASTER,    Console::No },
             { "delete", HandleGearSetDelete, SEC_GAMEMASTER,    Console::No },
             { "reload", HandleGearSetReload, SEC_ADMINISTRATOR, Console::No },
         };
